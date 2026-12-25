@@ -1,11 +1,27 @@
 {
   "status": true,
-  "data": {
-    "active": true,
-    "name": "winprobd",
-    "url": "https://winprobd.com",
-    "domains": ["winprobd.com","www.winprobd.com"],
-    "expires": "2032-12-31",
-    "message": ""
-  }
+  "data": [
+    {
+      "active": true,
+      "name": "winprobd",
+      "url": "https://winprobd.com",
+      "domains": [
+        "winprobd.com",
+        "www.winprobd.com"
+      ],
+      "expires": "2032-12-31",
+      "message": ""
+    },
+    {
+      "active": true,
+      "name": "gt777",
+      "url": "https://gt777.nl",
+      "domains": [
+        "gt777.nl",
+        "www.gt777.nl"
+      ],
+      "expires": "2032-12-31",
+      "message": ""
+    }
+  ]
 }
